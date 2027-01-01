@@ -24,11 +24,3 @@ Both SVG banners use the Rose Creek Labs palette and contain no duplicated avata
 | Copper / Burnished Gold | `#C88246` | Primary signal curve, hairline rule, eyebrow accent, active node |
 | Coastal Slate | `#4A5B6B` | Secondary copy, contours, subtle dot-grid backdrop |
 | Warm Off-White | `#F7F6F3` | Light banner canvas, dark banner primary headline |
-
-The `<picture>` block in [`profile/README.md`](./profile/README.md) automatically switches between the dark and light SVG variants via `prefers-color-scheme`.
-
-## Editing Notes
-
-- Keep the default branch named `main` so links inside `profile/README.md` pointing to `blob/main/SECURITY.md` and `blob/main/CODE_OF_CONDUCT.md` resolve cleanly.
-- To override a policy for a specific repository, add a repository-local `SECURITY.md` or `CODE_OF_CONDUCT.md` inside that repo's root or `.github/` folder.
-- **Contact:** [rosecreeklabs@gmail.com](mailto:rosecreeklabs@gmail.com) · [rosecreeklabs.com](https://rosecreeklabs.com)
