@@ -19,7 +19,7 @@ Private client deliverables and custom engagements are governed by the security 
 Please **do not** report security vulnerabilities through public GitHub issues, discussions, or pull requests.
 
 1. **Preferred — GitHub Private Vulnerability Reporting:** Navigate to the affected repository's **Security** tab and select **Report a vulnerability** (if enabled on that repository) to submit a confidential advisory directly to maintainers.
-2. **Email Fallback:** Send details to **[rosecreeklabs@gmail.com](mailto:rosecreeklabs@gmail.com)** with the subject line:
+2. **Email Fallback:** Send details to **[security@rosecreeklabs.com](mailto:security@rosecreeklabs.com)** with the subject line:
    `Security Report: <repository-name>`
 
 ### Helpful Details to Include
