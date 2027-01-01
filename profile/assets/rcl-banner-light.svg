@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-labelledby="rcl-light-title rcl-light-desc">
+  <title id="rcl-light-title">Rose Creek Labs</title>
+  <desc id="rcl-light-desc">Rose Creek Labs — Applied AI, Data Science, and Engineering Systems in San Diego, CA.</desc>
+  <defs>
+    <linearGradient id="bgLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7F6F3"/>
+      <stop offset="65%" stop-color="#F3F5F7"/>
+      <stop offset="100%" stop-color="#E7EDF2"/>
+    </linearGradient>
+    <linearGradient id="copperStroke" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C88246" stop-opacity="0.15"/>
+      <stop offset="45%" stop-color="#C88246" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#B06B31" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="navyCurrent" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#122B43" stop-opacity="0.02"/>
+      <stop offset="50%" stop-color="#4A5B6B" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#122B43" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="slateCurrent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4A5B6B" stop-opacity="0.04"/>
+      <stop offset="60%" stop-color="#4A5B6B" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#122B43" stop-opacity="0.26"/>
+    </linearGradient>
+    <pattern id="dotGridLight" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#4A5B6B" fill-opacity="0.16"/>
+    </pattern>
+    <radialGradient id="gridMaskGrad" cx="84%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridFadeLight">
+      <rect x="580" y="0" width="620" height="260" fill="url(#gridMaskGrad)"/>
+    </mask>
+    <clipPath id="frameClipLight">
+      <rect x="0.5" y="0.5" width="1199" height="259" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frameClipLight)">
+    <!-- Canvas -->
+    <rect x="0" y="0" width="1200" height="260" fill="url(#bgLight)"/>
+
+    <!-- Subtle right-hand precision dot grid -->
+    <rect x="580" y="0" width="620" height="260" fill="url(#dotGridLight)" mask="url(#gridFadeLight)"/>
+
+    <!-- Ambient layered coastal current / signal contours (no duplicate logo mark) -->
+    <path d="M 560 278 C 680 250, 760 155, 895 142 C 1020 130, 1095 62, 1220 26" fill="none" stroke="url(#navyCurrent)" stroke-width="1.25"/>
+    <path d="M 605 280 C 725 232, 815 170, 940 164 C 1060 158, 1125 98, 1220 74" fill="none" stroke="url(#slateCurrent)" stroke-width="1.2"/>
+    <path d="M 650 282 C 770 212, 855 190, 975 186 C 1085 182, 1140 138, 1220 120" fill="none" stroke="url(#navyCurrent)" stroke-width="1.1" stroke-dasharray="4 6"/>
+    <path d="M 590 258 C 720 198, 795 110, 930 100 C 1045 92, 1110 24, 1220 -8" fill="none" stroke="url(#slateCurrent)" stroke-width="1"/>
+    <path d="M 700 282 C 815 240, 895 212, 1015 210 C 1110 208, 1165 178, 1220 162" fill="none" stroke="url(#navyCurrent)" stroke-width="1"/>
+
+    <!-- Primary copper signal curves -->
+    <path d="M 625 270 C 745 218, 825 132, 955 122 C 1070 113, 1125 56, 1220 34" fill="none" stroke="url(#copperStroke)" stroke-width="2.2"/>
+    <path d="M 680 276 C 795 224, 875 162, 1000 154 C 1095 148, 1145 106, 1220 92" fill="none" stroke="#C88246" stroke-opacity="0.32" stroke-width="1.2"/>
+
+    <!-- Data coordinate nodes along primary contours -->
+    <circle cx="786.2" cy="180.2" r="3" fill="#F7F6F3" stroke="#C88246" stroke-width="1.8"/>
+    <circle cx="955" cy="122" r="4.2" fill="#C88246"/>
+    <circle cx="955" cy="122" r="9.5" fill="#C88246" fill-opacity="0.14"/>
+    <circle cx="1095.0" cy="82.9" r="3.2" fill="#F7F6F3" stroke="#122B43" stroke-width="1.7"/>
+    <circle cx="1000" cy="154" r="2.6" fill="#4A5B6B" fill-opacity="0.75"/>
+    <circle cx="1072.5" cy="86.0" r="2.2" fill="#4A5B6B" fill-opacity="0.55"/>
+    <circle cx="895" cy="142" r="2.4" fill="#122B43" fill-opacity="0.5"/>
+
+    <!-- Delicate top-edge copper accent rule -->
+    <rect x="0" y="0" width="1200" height="3" fill="#122B43"/>
+    <rect x="0" y="0" width="240" height="3" fill="#C88246"/>
+
+    <!-- Typographic hierarchy (left negative space) -->
+    <rect x="72" y="71" width="38" height="2.5" rx="1.25" fill="#C88246"/>
+    <text x="122" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="2.4" fill="#4A5B6B">SAN DIEGO, CA</text>
+
+    <text x="72" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-1.3" fill="#122B43">Rose Creek Labs</text>
+
+    <text x="72" y="175" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="400" letter-spacing="0.15" fill="#4A5B6B">Applied AI  <tspan fill="#C88246" font-weight="600">&#183;</tspan>  Data Science  <tspan fill="#C88246" font-weight="600">&#183;</tspan>  Engineering Systems</text>
+
+    <text x="72" y="213" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="500" letter-spacing="0.4" fill="#4A5B6B" fill-opacity="0.88">rosecreeklabs.com</text>
+  </g>
+
+  <!-- Crisp outer hairline frame -->
+  <rect x="0.5" y="0.5" width="1199" height="259" rx="14" fill="none" stroke="#CFD8E0" stroke-width="1"/>
+</svg>
