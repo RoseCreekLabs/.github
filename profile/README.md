@@ -27,6 +27,6 @@ We partner with engineering and product teams through scoped advisory engagement
 ### Contact & Policies
 
 - **Website:** [rosecreeklabs.com](https://rosecreeklabs.com)
-- **Email:** [rosecreeklabs@gmail.com](mailto:rosecreeklabs@gmail.com)
+- **Email:** [hello@rosecreeklabs.com](mailto:hello@rosecreeklabs.com)
 - **Security:** See our [organization security policy](https://github.com/RoseCreekLabs/.github/blob/main/SECURITY.md)
 - **Community Standards:** See our [Code of Conduct](https://github.com/RoseCreekLabs/.github/blob/main/CODE_OF_CONDUCT.md)
